@@ -13,7 +13,7 @@
 *{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Heebo,Arial,sans-serif;overflow-x:clip;}
 h1,h2,h3{font-weight:700;margin:0;text-wrap:balance}
-h1{font-size:clamp(52px,7.2vw,104px);line-height:1;letter-spacing:-.045em}h1 span{display:block}h1 span+span{color:var(--red)}
+h1{font-size:clamp(42px,4.9vw,70px);line-height:1.06;letter-spacing:-.04em}h1 span{display:block}h1 span+span{color:var(--red)}
 h2{font-size:clamp(32px,3.7vw,50px);line-height:1.1;letter-spacing:-.025em}h3{font-size:21px;line-height:1.3}
 p{margin:0}a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:3px}
 .w{max-width:1240px;margin:auto;padding-inline:max(18px,3vw)}section{padding-block:clamp(68px,9vw,132px)}
@@ -65,12 +65,12 @@ header .w>a:not(.btn){white-space:nowrap}header .btn{white-space:nowrap}figure{w
 .tile.on{border-color:var(--red);box-shadow:0 0 34px #ff40306b,inset 0 1px #ffffff17}.tile.on:not(.wa) svg{color:var(--red)}
 figcaption{display:flex;justify-content:center;align-items:center;gap:12px;min-height:44px;margin-top:10px;font-size:17px}
 #play{flex:none;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;background:none;color:inherit;display:grid;place-items:center;cursor:pointer}
-@media(max-width:860px){.hero .w{flex-direction:column;gap:22px;min-height:0}.txt1,figure{width:100%}figure{max-width:560px}h1{font-size:clamp(52px,15vw,88px)}figcaption{font-size:16px}.menu{display:block}.gr .nm{flex-direction:column;align-items:flex-start;justify-content:center;line-height:1.3}.gr .nm small{display:block}}
+@media(max-width:860px){.hero .w{flex-direction:column;gap:22px;min-height:0}.txt1,figure{width:100%}figure{max-width:560px}h1{font-size:clamp(38px,11.4vw,72px)}figcaption{font-size:16px}.menu{display:block}.gr .nm{flex-direction:column;align-items:flex-start;justify-content:center;line-height:1.3}.gr .nm small{display:block}}
 @media(max-width:420px){.brand small{display:none}.brand b{white-space:nowrap}header .w{gap:12px}.acts{gap:8px}.acts .btn{padding:0 18px;gap:9px}}
 </style></head><body>
 <header><div class="w"><div class="brand"><svg viewBox="0 0 44 40" fill="none" stroke="#ff5444" stroke-width="3.5" aria-hidden="true"><path d="M4 32V12Q4 -1 13 10L31 31Q40 42 40 28V8M12 35V20L23 33M32 5V20L21 7"/></svg><b>ניר זהר</b><small>סטודיו <bdi>AI</bdi></small></div><a href="#agents">מה סוכנים עושים</a><a href="#work">איך עובדים</a><a href="#me">מי אני</a><a class="btn" href="#talk">דברו איתי</a><details class="menu"><summary aria-label="תפריט"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><nav><a href="#agents">מה סוכנים עושים</a><a href="#work">איך עובדים</a><a href="#plan">כמה זמן זה לוקח</a><a href="#me">מי אני</a></nav></details></div></header>
 <main>
-<div class="hero"><div class="w"><div class="txt1"><h1><span>מוח אחד.</span><span>הרבה ידיים.</span></h1><p>אני בונה לעסקים מוח ארגוני: שכבה אחת שמרכזת את הידע מהמערכות, המסמכים וההתכתבויות, ומפעילה סוכנים וירטואליים לפי הצרכים שלכם.</p>
+<div class="hero"><div class="w"><div class="txt1"><h1><span>סוכנים שמכירים</span><span>את העסק שלכם.</span></h1><p>לכל עסק יש ידע ודרך עבודה משלו. אני ממפה אותם, ועל הבסיס הזה בונה שכבת AI, אוטומציות וסוכנים שפותרים את הבעיות שהכי כואבות לכם.</p>
 <div class="acts"><a class="btn" href="#talk">לקבוע שיחה של 20 דקות<svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 10H2m6-6-6 6 6 6"/></svg></a><a class="btn o" href="#work">איך עובדים</a></div></div>
 <figure><div class="art" id="art" role="img" aria-label="הכלים של העסק מחוברים לידע הארגוני, ומידע זורם ביניהם כל הזמן"><canvas id="cv"></canvas></div><figcaption><button id="play"></button><span id="cap"></span></figcaption></figure></div></div>
 <div class="three"><div class="w"><p>הידע נשאר בחברה וזמין לכל מחלקה, לפי ההרשאות שלה.</p><p>עבודה שחוזרת על עצמה עוברת לסוכנים, באישור הצוות.</p><p>כל סוכן חדש נשען על מה שכבר נבנה.</p></div></div>
